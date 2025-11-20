@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prcatical 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <img id="profile-image" src="me.jpg" alt="Profile Image" class="card-image">
+        <h2 class="card-name">Avinash Rout</h2>
+        <p class="card-roll"><strong>Enrollment number:</strong> 230101027131</p>
+        <p class="card-info">I am a Btech cse student.</p>
+        <button type="button" onclick="buttonfun()">Click Me</button>
+    </div>
+</body>
+<script>
+    function buttonfun(){
+        document.getElementById("profile-image").src = "WhatsApp Image 2025-03-30 at 11.47.21_f2f3ae0c.jpg";
+        document.querySelector(".card-name").textContent = "These are my friends";
+        document.querySelector(".card-roll").textContent = " ";
+        document.querySelector(".card-info").textContent = "They are my best friends.";
+    }
+</script>
+</html>

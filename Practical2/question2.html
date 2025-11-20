@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Question 2</h1>
+        <p>Design a simple form with name, email, and submit button using HTML, styled with CSS, and use 
+JavaScript to display entered values.</p>
+    </header>
+    <div class="card">
+        <h2>Simple Form</h2>
+        <form id="simpleForm">
+            <input type="text" id="name" placeholder="Name" required class="form-input"><br>
+            <input type="email" id="email" placeholder="Email" required class="form-input"><br>
+            <button type="submit" class="form-btn">Submit</button>
+        </form>
+        <div id="formResult">
+            <p id="formOutput"></p>
+        </div>
+    </div>
+    <div class="nav-buttons">
+        <button id="prevButton" onclick="location.href='question1.html'">Previous</button>
+        <button id="toggleButton" onclick="location.href='index.html'">Go to Question 1</button>
+    </div>
+    
+
+
+    <script src="script.js"></script>
+</body>
+</html>

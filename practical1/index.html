@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Practical 1 Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        function showSection(id) {
+            document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
+            document.getElementById(id).classList.add('active');
+        }
+        window.onload = function() {
+            showSection('q1');
+        }
+    </script>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#" onclick="showSection('q1')">Question 1</a>
+        <a href="#" onclick="showSection('q2')">Question 2</a>
+        <a href="#" onclick="showSection('q3')">Question 3</a>
+    </nav>
+    <div class="center-div">
+        <!-- Question 1 -->
+        <div class="section" id="q1">
+            <h2>My Details</h2>
+            <h3>Name: Avinash Rout</h3>
+            <h4>Enrolment Number: 123456789</h4>
+            <h4>Course: Bachelor of Science in Computer Science</h4>
+            <p>Welcome to my profile page!</p>
+        </div>
+        <!-- Question 2 -->
+        <div class="section" id="q2">
+            <h2>Favourite Subjects</h2>
+            <ul>
+                <li>Mathematics</li>
+                <li>Computer Programming</li>
+                <li>Data Structures</li>
+                <li>Data Science</li>
+                <li>AI/ML</li>
+                <li>Web Development</li>
+                <li>Operating Systems</li>
+            </ul>
+        </div>
+        <!-- Question 3 -->
+        <div class="section" id="q3">
+            <h2>About My College</h2>
+            <p>
+                I am a student at Gandhinagar University.
+            </p>
+            <a href="https://gandhinagaruni.ac.in/" target="_blank">Visit Gandhinagar University Website</a>
+        </div>
+    </div>
+</body>
+</html>
